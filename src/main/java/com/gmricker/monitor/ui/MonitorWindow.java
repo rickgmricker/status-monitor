@@ -126,8 +126,8 @@ public final class MonitorWindow extends JFrame implements ThemeAware, LanguageA
         });
         setUndecorated(true);
         setDefaultCloseOperation(DO_NOTHING_ON_CLOSE);
-        setSize(330, 320);
-        setMinimumSize(new Dimension(330, 260));
+        setSize(340, 320);
+        setMinimumSize(new Dimension(330, 296));
         setLocationRelativeTo(null);
         setAutoRequestFocus(false);
 

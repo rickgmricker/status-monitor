@@ -4,7 +4,8 @@ import static com.gmricker.monitor.i18n.I18n.tr;
 import com.gmricker.monitor.i18n.LanguageAware;
 
 import com.gmricker.monitor.metrics.PcSpecs;
-import java.awt.BorderLayout;
+
+import java.awt.*;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutionException;
 import javax.swing.BorderFactory;
@@ -29,7 +30,7 @@ final class SpecsPanel extends JPanel implements AutoCloseable, ThemeAware, Lang
         details.setEditable(false);
         details.setLineWrap(true);
         details.setWrapStyleWord(true);
-        details.setFont(UIManager.getFont("Label.font"));
+        details.setFont(UIManager.getFont("Label.font").deriveFont(getFont().getSize2D()+0.25f));
         details.setBorder(BorderFactory.createEmptyBorder(6, 6, 6, 6));
         add(new JScrollPane(details), BorderLayout.CENTER);
         var controls = new JPanel(new BorderLayout());
